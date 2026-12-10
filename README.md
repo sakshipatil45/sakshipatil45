@@ -9,46 +9,44 @@ My work spans **Python development, REST APIs, full-stack applications, database
 I enjoy working across the engineering stack — understanding problems, designing solutions, building reliable backend services, integrating technologies, and developing applications that are useful beyond a demo.
 
 ---
-
 ## 💻 Areas I Work In
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,postgres,mysql,redis](https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,postgres,mysql,redis)" alt="Backend technologies" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,postgres,mysql,redis&perline=8](https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,postgres,mysql,redis\&perline=8)" />
 \</p>
 
 **Also work with:** REST APIs · SQLAlchemy · Celery · Async Programming
 
 ### AI & Generative AI
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow](https://skillicons.dev/icons?i=python,pytorch,tensorflow)" alt="AI and machine learning technologies" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=8](https://skillicons.dev/icons?i=python,pytorch,tensorflow\&perline=8)" /> \</p>
 
 **Also work with:** LangChain · LangGraph · Gemini API · Groq API · Prompt Engineering · AI Agents · Multi-Agent Workflows · LLM Applications · RAG · Scikit-learn · Pandas · NumPy
 
 ### Full-Stack Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite)" alt="Full-stack technologies" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite&perline=8](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite\&perline=8)" /> \</p>
 
 **Also work with:** Responsive UI Development · Recharts
 
 ### Databases & Data
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase)" alt="Database technologies" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase&perline=8](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase\&perline=8)" /> \</p>
 
 ### Software Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,cs,dotnet](https://skillicons.dev/icons?i=java,cs,dotnet)" alt="Software development technologies" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,cs,dotnet&perline=8](https://skillicons.dev/icons?i=java,cs,dotnet\&perline=8)" /> \</p>
 
-**Also work with:** C# · .NET · WPF · XAML · MVVM · ASP.NET Core
+**Also work with:** WPF · XAML · MVVM · ASP.NET Core
 
 ### Tools & DevOps
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,kubernetes,nginx](https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,kubernetes,nginx)" alt="Development tools and DevOps technologies" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,kubernetes,nginx&perline=8](https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,kubernetes,nginx\&perline=8)" /> \</p>
 
 **Also work with:** Postman · Playwright · Splunk · Razorpay · Google Maps API · Brevo
+
 
 ---
 
