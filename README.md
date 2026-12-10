@@ -15,70 +15,82 @@ I enjoy working across the engineering stack — understanding problems, designi
 
 ### Backend Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-
-**Also:** REST APIs · SQLAlchemy · Celery · Async Programming
+![Python](https://img.shields.io/badge/Python-555555?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-555555?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-555555?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-555555?style=flat-square)
+![Express](https://img.shields.io/badge/Express-555555?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat-square)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-555555?style=flat-square)
+![Celery](https://img.shields.io/badge/Celery-555555?style=flat-square)
+![Async Programming](https://img.shields.io/badge/Async_Programming-555555?style=flat-square)
 
 ### AI & Generative AI
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**LLM & AI Tools:** LangChain · LangGraph · Gemini API · Groq API
-
-**Concepts:** Prompt Engineering · AI Agents · Multi-Agent Workflows · LLM Applications · RAG
-
-**Data Libraries:** Pandas · NumPy
+![PyTorch](https://img.shields.io/badge/PyTorch-555555?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-555555?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-555555?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-555555?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-555555?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-555555?style=flat-square)
+![Groq API](https://img.shields.io/badge/Groq_API-555555?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-555555?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-555555?style=flat-square)
+![Multi-Agent Workflows](https://img.shields.io/badge/Multi--Agent_Workflows-555555?style=flat-square)
+![LLM Applications](https://img.shields.io/badge/LLM_Applications-555555?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-555555?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-555555?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-555555?style=flat-square)
 
 ### Full-Stack Development
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Also:** Responsive UI Development · Recharts
+![React](https://img.shields.io/badge/React-555555?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-555555?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-555555?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-555555?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-555555?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-555555?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-555555?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-555555?style=flat-square)
+![Recharts](https://img.shields.io/badge/Recharts-555555?style=flat-square)
+![Responsive UI Development](https://img.shields.io/badge/Responsive_UI_Development-555555?style=flat-square)
 
 ### Databases & Data Storage
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Also:** Supabase
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-555555?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-555555?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-555555?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-555555?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-555555?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-555555?style=flat-square)
 
 ### Software Development
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-**Also:** WPF · XAML · MVVM · ASP.NET Core
+![Java](https://img.shields.io/badge/Java-555555?style=flat-square)
+![CSharp](https://img.shields.io/badge/C%23-555555?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-555555?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-555555?style=flat-square)
+![XAML](https://img.shields.io/badge/XAML-555555?style=flat-square)
+![MVVM](https://img.shields.io/badge/MVVM-555555?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-555555?style=flat-square)
 
 ### Tools & DevOps
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-555555?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-555555?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-555555?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-555555?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-555555?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-555555?style=flat-square)
+![Nginx](https://img.shields.io/badge/Nginx-555555?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-555555?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-555555?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-555555?style=flat-square)
+![Razorpay](https://img.shields.io/badge/Razorpay-555555?style=flat-square)
+![Google Maps API](https://img.shields.io/badge/Google_Maps_API-555555?style=flat-square)
+![Brevo](https://img.shields.io/badge/Brevo-555555?style=flat-square)
 
-**Also:** GitHub Actions · Nginx · Postman · Playwright · Splunk · Razorpay · Google Maps API · Brevo
-
----
 
 ## 📊 GitHub Statistics
 
