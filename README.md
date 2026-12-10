@@ -1,140 +1,104 @@
-<div align="center">
+# Hey, I'm Sakshi Patil 👋
 
-# Hey, I'm Sakshi Patil👋
+### Software Engineer | Python | Backend Development | AI Engineering
 
-### Full-Stack Developer · Exploring AI Engineering
+I build software applications, backend systems, and AI-powered solutions with a focus on solving practical problems.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=650&lines=Building+things+that+solve+real+problems;Learning+AI+one+project+at+a+time;Full-Stack+Development+%2B+AI;Always+curious%2C+always+building" />
+My work spans **Python development, REST APIs, full-stack applications, database-driven systems, C#/.NET development, and Generative AI**.
 
-<br/>
-
-</div>
+I enjoy working across the engineering stack — understanding problems, designing solutions, building reliable backend services, integrating technologies, and developing applications that are useful beyond a demo.
 
 ---
 
-## 👋 A little about me
+## 💻 Areas I Work In
 
-I'm Sakshi, a Computer Science & Engineering student who enjoys **building things, figuring out how they work, and turning ideas into working applications**.
+### Backend Development
 
-I've worked across web, mobile, backend and AI-related projects, but these days I'm mainly interested in becoming a **Full-Stack AI Engineer**.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,postgres,mysql,redis](https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,postgres,mysql,redis)" alt="Backend technologies" />
+\</p>
 
-Right now, I'm spending most of my time improving my fundamentals and learning how AI can actually be used inside real applications — not just building another chatbot.
+**Also work with:** REST APIs · SQLAlchemy · Celery · Async Programming
 
-* 🔨 Currently working on **Forensiq**, an AI-powered security investigation platform
-* 🌱 Learning **LLMs, RAG, AI Agents & LangGraph**
-* 💻 Working with **Python, FastAPI, React, Next.js & TypeScript**
-* 🗄️ Learning more about **PostgreSQL, APIs & backend architecture**
-* 🧠 Practicing **DSA, SQL & core CS concepts**
-* 🚀 Interested in building useful products rather than just demo projects
+### AI & Generative AI
 
----
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow](https://skillicons.dev/icons?i=python,pytorch,tensorflow)" alt="AI and machine learning technologies" /> \</p>
 
-## 🧰 Things I work with
+**Also work with:** LangChain · LangGraph · Gemini API · Groq API · Prompt Engineering · AI Agents · Multi-Agent Workflows · LLM Applications · RAG · Scikit-learn · Pandas · NumPy
 
-<div align="center">
+### Full-Stack Development
 
-### Languages
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite)" alt="Full-stack technologies" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,php,cs" />
+**Also work with:** Responsive UI Development · Recharts
 
-<br/><br/>
+### Databases & Data
 
-### Frontend
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase)" alt="Database technologies" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+### Software Development
 
-<br/><br/>
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,cs,dotnet](https://skillicons.dev/icons?i=java,cs,dotnet)" alt="Software development technologies" /> \</p>
 
-### Backend & Database
+**Also work with:** C# · .NET · WPF · XAML · MVVM · ASP.NET Core
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mysql,supabase" />
+### Tools & DevOps
 
-<br/><br/>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,kubernetes,nginx](https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,kubernetes,nginx)" alt="Development tools and DevOps technologies" />
+\</p>
 
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel" />
-
-</div>
-
-## 🔭 What I'm working on
-
-### Forensiq
-
-An AI-powered security operations and investigation platform I'm building with my team.
-
-The idea is simple: **make security alert investigation less manual** by using AI agents to help with things like IOC analysis, threat intelligence, MITRE ATT&CK mapping and incident investigation.
-
-It's currently a work in progress, and I'm learning a lot while building it.
-
-**Stack:** `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `LangGraph` `Docker`
+**Also work with:** Postman · Playwright · Splunk · Razorpay · Google Maps API · Brevo
 
 ---
 
+## 🚀 Featured Projects
 
+### 1. Forensiq — AI-Powered Security Investigation Platform
 
-## 📊 GitHub
+A multi-agent security investigation platform designed to support security alert analysis and threat investigation.
 
-<div align="center">
+- Contributed to the Next.js and TypeScript frontend, including dashboard interfaces.
+- Worked on frontend integration and project documentation.
+- Platform capabilities include IOC analysis, threat intelligence, MITRE ATT&CK mapping, investigation timelines, risk scoring, and Splunk alert ingestion.
 
-<img src="https://github-readme-stats.vercel.app/api?username=sakshipatil45&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true" width="48%" />
+**Tech Stack:** Python · FastAPI · Next.js · TypeScript · LangGraph · LangChain · Splunk · Docker
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshipatil45&layout=compact&theme=transparent&hide_border=true&langs_count=8" width="40%" />
+[View Repository](https://github.com/Ayushman-11/Forensiq)
 
-<br/><br/>
+## 📊 GitHub Statistics
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sakshipatil45&theme=transparent&hide_border=true" width="55%" />
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sakshipatil45&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sakshipatil45\&show_icons=true\&theme=transparent\&hide_border=true\&include_all_commits=true)" alt="GitHub statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakshipatil45&layout=compact&theme=transparent&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshipatil45\&layout=compact\&theme=transparent\&hide_border=true\&langs_count=8)" alt="Most used languages" />
+\</p>
 
-</div>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=sakshipatil45&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sakshipatil45\&theme=transparent\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
 
----
-
-## 📈 A bit of my coding activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sakshipatil45&theme=github-compact&hide_border=true&area=true" width="95%" />
-
-</div>
-
----
-
-## 💭 What I'm aiming for
-
-I want to become the kind of engineer who can take an idea from:
-
-**idea → UI → API → database → AI → deployment**
-
-without being dependent on a separate tool or framework for every small problem.
-
-Still learning, still experimenting, and still figuring things out — one project at a time.
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sakshipatil45&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sakshipatil45\&theme=github-compact\&hide_border=true\&area=true)" alt="GitHub contribution activity graph" />
+\</p>
 
 ---
 
-## 🤝 Let's connect
+## 🤝 Connect With Me
 
-<div align="center">
+\<p>
+&#x20; \<a href="mailto\:sakshicpatil2006\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/sakshipatil45/](https://www.linkedin.com/in/sakshipatil45/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/sakshipatil45](https://github.com/sakshipatil45)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
-<a href="https://www.linkedin.com/in/sakship11/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+---
 
-<a href="mailto:sakshicpatil2006@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/sakshipatil45">
-<img src="https://img.shields.io/badge/GitHub-@sakshipatil45-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### `Build → Break → Learn → Repeat`
-
-</div>
+\<p align="center">
+&#x20; \<i>Building, experimenting, and solving problems through code.\</i>
+\</p>
