@@ -3,11 +3,14 @@
 
 ### Software Engineer | Python | Backend Development | AI Engineering
 
-I build software applications, backend systems, and AI-powered solutions with a focus on solving practical problems.
+I turn ideas into working software — building backend systems, intelligent applications, and solutions that solve real-world problems.
 
-My work spans **Python development, REST APIs, full-stack applications, database-driven systems, C#/.NET development, and Generative AI**.
+My focus is on **Python engineering, backend development, full-stack applications, and Generative AI**, combining solid software fundamentals with modern technologies.
 
-I enjoy working across the engineering stack — understanding problems, designing solutions, building reliable backend services, integrating technologies, and developing applications that are useful beyond a demo.
+From designing APIs and working with databases to developing AI-powered workflows and application interfaces, I enjoy building systems where different technologies come together to create meaningful solutions.
+
+**Driven by curiosity. Focused on engineering. Always building.**
+
 
 ---
 
