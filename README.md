@@ -1,5 +1,5 @@
 
-# Hey, I'm Sakshi Patil 👋
+# Sakshi Patil 
 
 ### Software Engineer | Python | Backend Development | AI Engineering
 
@@ -11,117 +11,72 @@ I enjoy working across the engineering stack — understanding problems, designi
 
 ---
 
-## 💻 Areas I Work In
+## 💻 Technical Skills
 
 ### Backend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,postgres,mysql&perline=8" alt="Backend technologies" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
-**Also work with:** FastAPI · Flask · Express · REST APIs · SQLAlchemy · Celery · Redis · Async Programming
+**Also:** REST APIs · SQLAlchemy · Celery · Async Programming
 
 ### AI & Generative AI
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=8" alt="AI technologies" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-**Also work with:** LangChain · LangGraph · Gemini API · Groq API · Prompt Engineering · AI Agents · Multi-Agent Workflows · LLM Applications · RAG · Scikit-learn · Pandas · NumPy
+**LLM & AI Tools:** LangChain · LangGraph · Gemini API · Groq API
+
+**Concepts:** Prompt Engineering · AI Agents · Multi-Agent Workflows · LLM Applications · RAG
+
+**Data Libraries:** Pandas · NumPy
 
 ### Full-Stack Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite&perline=8" alt="Full-stack technologies" />
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-**Also work with:** Responsive UI Development · Recharts
+**Also:** Responsive UI Development · Recharts
 
-### Databases & Data
+### Databases & Data Storage
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase&perline=8" alt="Database technologies" />
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-**Also work with:** Supabase
+**Also:** Supabase
 
 ### Software Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cs,dotnet&perline=8" alt="Software development technologies" />
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-**Also work with:** WPF · XAML · MVVM · ASP.NET Core
+**Also:** WPF · XAML · MVVM · ASP.NET Core
 
 ### Tools & DevOps
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,kubernetes,nginx&perline=8" alt="Development tools and DevOps" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-**Also work with:** GitHub Actions · Postman · Playwright · Splunk · Razorpay · Google Maps API · Brevo
-
----
-
-## 🚀 Featured Projects
-
-### 1. Forensiq — AI-Powered Security Investigation Platform
-
-A multi-agent security investigation platform designed to support security alert analysis and threat investigation.
-
-- Contributed to the Next.js and TypeScript frontend, including dashboard interfaces.
-- Worked on frontend integration and project documentation.
-- Platform capabilities include IOC analysis, threat intelligence, MITRE ATT&CK mapping, investigation timelines, risk scoring, and Splunk alert ingestion.
-
-**Tech Stack:** Python · FastAPI · Next.js · TypeScript · LangGraph · LangChain · Splunk · Docker
-
-[View Repository](https://github.com/Ayushman-11/Forensiq)
-
-### 2. ChurnSense — Customer Churn Prediction
-
-A machine learning project focused on predicting customer churn using classification techniques.
-
-- Performed data preprocessing and exploratory data analysis.
-- Developed and evaluated a customer churn classification model.
-- Used Random Forest for model training and Joblib for model persistence.
-
-**Tech Stack:** Python · Scikit-learn · Pandas · NumPy · Random Forest · Joblib
-
-### 3. Dorkly — Public Program Discovery Platform
-
-A platform for discovering publicly available program pages from search sources, GitHub, and curated seed URLs.
-
-- Supports discovery and crawling of public program pages.
-- Fetches and processes published program content.
-- Uses asynchronous processing for discovery workflows.
-- Uses GitHub Actions for automated discovery workflows.
-
-**Tech Stack:** Python · FastAPI · Next.js · React · TypeScript · PostgreSQL · Celery · Redis · Playwright · Node.js · MongoDB · Supabase
-
-[View Repository](https://github.com/digiroots-in/dorkly) · [Live Application](https://dorkly-frontend.vercel.app/)
-
-### 4. ERP Deployment Tool — Zanvar Group
-
-A C#/.NET desktop application designed to support deployment-related operations.
-
-- Implemented file change detection using SHA-256 hashing.
-- Worked with JSON snapshots to track file states.
-- Supported asynchronous deployment operations.
-- Used the MVVM architecture for application structure.
-
-**Tech Stack:** C# · .NET · WPF · XAML · MVVM · SHA-256 · JSON · Async Programming
-
-### 5. Neara — Location-Based Application
-
-A location-based application developed as part of a four-member team.
-
-- Integrated Google Maps and location-based functionality.
-- Worked with Supabase authentication and real-time capabilities.
-- Integrated Razorpay payment functionality.
-
-**Tech Stack:** Flutter · Dart · Supabase · PostgreSQL · REST APIs · Razorpay · Google Maps
-
-[View Repository](https://github.com/Ayushman-11/neara_web)
+**Also:** GitHub Actions · Nginx · Postman · Playwright · Splunk · Razorpay · Google Maps API · Brevo
 
 ---
 
